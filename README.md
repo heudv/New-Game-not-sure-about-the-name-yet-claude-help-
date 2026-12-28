@@ -14,6 +14,8 @@ Du arbeitest in der Nachtschicht am Hafen, prüfst Papiere und findest heraus, w
 
 - **WASD**: laufen
 - **Maus**: umsehen (vorher ins Bild klicken)
+- e greifen
+- f werfen
 
 Alles Weitere erklärt die Einführung im Spiel.
 
